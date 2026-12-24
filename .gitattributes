@@ -1,0 +1,2 @@
+# Signed content, line endings must not be converted
+pyas2/tests/fixtures/signed_lf_message.as2 -text
